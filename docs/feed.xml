@@ -6,6 +6,13 @@
     <link>https://clover-ai434.github.io/board-company-blog/</link>
     <atom:link href="https://clover-ai434.github.io/board-company-blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>交通費申請の定期区間重複チェックをAIに任せたら、過大申請の見落としが減った</title>
+      <description>出張や外出の交通費申請では、申請者が普段使っている定期券の区間を含めたまま実費を申請してしまうことがある。承認者は全社員の定期券区間を把握しているわけではなく、申請書の…</description>
+      <link>https://clover-ai434.github.io/board-company-blog/posts/2026-12-01-1.html</link>
+      <guid isPermaLink="true">https://clover-ai434.github.io/board-company-blog/posts/2026-12-01-1.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>使っていないSaaSライセンスの棚卸しをAIに任せたら、毎月の無駄な費用に気づけるようになった</title>
       <description>複数のSaaSツールを契約していると、担当者の異動や退職後もアカウントが残り続け、使われていないライセンス費用が静かに積み重なる。契約数が増えるほど、どのツールを誰がど…</description>
       <link>https://clover-ai434.github.io/board-company-blog/posts/2026-11-30-1.html</link>
