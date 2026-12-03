@@ -6,6 +6,13 @@
     <link>https://clover-ai434.github.io/board-company-blog/</link>
     <atom:link href="https://clover-ai434.github.io/board-company-blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>勤怠の打刻漏れチェックをAIに任せたら、給与計算の手直しが減った</title>
+      <description>打刻漏れは、本人が気づかないまま給与計算の段になって発覚することが多い。退勤の打刻だけ忘れていたり、休日出勤の記録がシステムに反映されていなかったりすると、月末の締め作…</description>
+      <link>https://clover-ai434.github.io/board-company-blog/posts/2026-12-03-1.html</link>
+      <guid isPermaLink="true">https://clover-ai434.github.io/board-company-blog/posts/2026-12-03-1.html</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>請求書送付元の口座変更チェックをAIに任せたら、詐称メールに気づけた</title>
       <description>取引先から「お支払い口座が変わりました」という連絡が届くと、つい文面を信じてそのまま新しい口座に払ってしまいがちだ。実際にはこれは、取引先を装って支払い先を差し替える詐…</description>
       <link>https://clover-ai434.github.io/board-company-blog/posts/2026-12-02-1.html</link>
