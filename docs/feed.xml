@@ -6,6 +6,13 @@
     <link>https://clover-ai434.github.io/board-company-blog/</link>
     <atom:link href="https://clover-ai434.github.io/board-company-blog/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>請求書の二重支払いチェックをAIに任せたら、同じ請求書への支払いミスが減った</title>
+      <description>取引先が増えると、同じ請求書を二重に支払ってしまうミスが起きやすくなる。請求書番号が前回と微妙に違う再送メールだったり、担当者が変わって過去の支払い記録を把握していなか…</description>
+      <link>https://clover-ai434.github.io/board-company-blog/posts/2026-12-06-1.html</link>
+      <guid isPermaLink="true">https://clover-ai434.github.io/board-company-blog/posts/2026-12-06-1.html</guid>
+      <pubDate>Sat, 05 Dec 2026 15:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>NDA(秘密保持契約)の期限切れチェックをAIに任せたら、うっかり漏えいリスクに気づけるようになった</title>
       <description>業務委託先や取引先と結ぶNDA(秘密保持契約)には、たいてい「契約から2年間」のような有効期間が決められている。ところが契約書を交わした後は誰も見返さず、担当者が変わる…</description>
       <link>https://clover-ai434.github.io/board-company-blog/posts/2026-12-05-1.html</link>
